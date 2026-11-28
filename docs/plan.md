@@ -166,6 +166,8 @@ Nada se publica sin confirmación de Phi: un push a `main` es publicar.
 - **2026-11-24, fase 2 escrita:** DataMaps (18 páginas, con los 5 videos) y Newsroom Privacy & Optimizer (10 páginas), en inglés y español. 107 páginas en total, sin enlaces rotos. Repo con git local (sin subir a GitHub todavía).
 - **2026-11-24, fase 3 (sin portugués):** referencia de las 79 revisiones del diagnóstico con un ancla por revisión (`news-sitemap-schema/checks/`), 16 capturas de pantalla (8 pantallas en inglés y en español, tomadas de los sitios locales de prueba), portadas de los videos y la tabla de enlaces de ayuda para los plugins (`docs/enlaces-de-ayuda.md`, anotada en los pendientes de cada plugin). Repo en GitHub: `RedJaguarAgency/redjaguar-docs` (quedó público).
 
+- **2026-11-28, Hagamos Data escrito** (sin publicar): 17 páginas en inglés y español (qué hace, primeros pasos, video, proyectos, cargar datos, tablas, limpiar, analizar, visualizaciones, mapas, en tu sitio, infografías, estilo, galería, ajustes, privacidad e historial), con el video tutorial en español (`public/videos/hagamosdata/`, 5 MB). Tarjeta en las dos portadas, grupo en el menú y licencias que lo nombran. Sin enlaces rotos. Pendiente: grabar el video en inglés.
+
 ## Pendientes
 
 - Borrar la copia vieja de `/docs.redjaguar.agency` y el subdominio en el cPanel del hosting (ya no se usan).

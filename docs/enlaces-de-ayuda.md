@@ -60,6 +60,25 @@ Si se agrega una revisión nueva al diagnóstico, hay que agregar su fila en `ch
 
 Ojo: las anclas cambian con el idioma (Starlight las arma con el título). Las rutas de página son iguales en los dos idiomas.
 
+## Hagamos Data
+
+Los enlaces están en el plugin (`Admin::help_url()` en `redjaguar-hagamosdata/includes/Admin/Admin.php`). Páginas escritas el 2026-11-28 (17 en cada idioma).
+
+| Pantalla (`page=`) | Ruta del manual |
+|---|---|
+| `rjhd` (Proyectos) y `rjhd-project` | `hagamosdata/projects/` |
+| `rjhd-import` (cargar datos; incluye conectar una hoja de Google) | `hagamosdata/get-data/` |
+| `rjhd-table` (pestaña Datos) | `hagamosdata/tables/` |
+| `rjhd-table&tab=clean` | `hagamosdata/clean/` |
+| `rjhd-table&tab=analyze` | `hagamosdata/analyze/` |
+| `rjhd-visual` (editor de visualizaciones) | `hagamosdata/visualizations/` |
+| `rjhd-infographic` (editor de infografías) | `hagamosdata/infographics/` |
+| `rjhd-settings` | `hagamosdata/settings/` |
+| `rjhd-style` (Estilo) | `hagamosdata/style/` |
+| `rjhd-gallery` (Galería) | `hagamosdata/gallery/` |
+| `rjhd-about` (Acerca de) | `hagamosdata/` |
+| Licencia de Hagamos Data | `licenses/` |
+
 ## Newsroom Privacy & Optimizer
 
 | Pantalla (`page=`) | Ruta del manual |

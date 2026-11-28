@@ -29,11 +29,13 @@ Manual para clientes de los plugins de Red Jaguar. Sitio estático hecho con Ast
 | `src/content/docs/licenses/` | Licencias y cuenta (común a los plugins de pago) |
 | `src/content/docs/news-sitemap-schema/` | News Sitemap & Schema (textos es_MX de su `.po`) |
 | `src/content/docs/datamaps/` | DataMaps (textos es_ES de su `.po`) |
+| `src/content/docs/hagamosdata/` | Hagamos Data (textos es_ES de su `.po`), 17 páginas por idioma (2026-11-28) |
 | `src/content/docs/newsroom-privacy-optimizer/` | Newsroom Privacy & Optimizer, gratis en WordPress.org (textos es_ES de su `.po`) |
 | `src/assets/<plugin>/<en|es>/` | Capturas de pantalla, una por idioma. Se toman de los sitios locales de prueba con el idioma del usuario cambiado (y se restaura después) |
 | `src/content/docs/news-sitemap-schema/checks.md` | Referencia de revisiones del diagnóstico, con un ancla por id; los plugins enlazan a `#<id>` |
 | `docs/enlaces-de-ayuda.md` | Qué página del manual le toca a cada pantalla de cada plugin |
 | `public/videos/datamaps/` | Los 5 videos tutoriales de DataMaps (en español; también en la versión en inglés hasta grabarlos en inglés) |
+| `public/videos/hagamosdata/` | El video tutorial de Hagamos Data (en español, también en la versión en inglés); cómo se hizo en `redjaguar-hagamosdata/docs/video/` |
 | `src/content/docs/support.md` | Soporte (roar@redjaguar.agency) |
 | `src/styles/custom.css` | Colores originales de Starlight; solo el título en el rojo de la marca (#ee2a24), junto al logo (decisión de Phi, 2026-11-24) |
 | `src/assets/logo-red-jaguar.svg` | Logo (cabeza de jaguar), también en `public/favicon.svg`. Los tres logos originales están en `docs/marca/` |

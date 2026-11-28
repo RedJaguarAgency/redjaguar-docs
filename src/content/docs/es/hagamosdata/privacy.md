@@ -1,0 +1,44 @@
+---
+title: "Privacidad: qué se publica"
+description: Tus datos se quedan en tu sitio; cada visualización publica solo los números que dibuja.
+sidebar:
+  order: 16
+---
+
+## Lo que se queda en tu sitio
+
+- Todo lo que cargas (archivos, celdas pegadas, hojas de Google, tablas) se guarda en tu WordPress. No pasa por servidores de Red Jaguar ni de terceros.
+- Tu tabla completa **nunca se publica**.
+- Las páginas públicas no piden nada a otros servidores: ni tipografías, ni mapas, ni botones de redes sociales.
+
+## Lo que publica cada visualización
+
+| Tipo | Qué publica |
+|---|---|
+| Casi todos (barras, líneas, donas, mapas de regiones o círculos, cifras…) | Solo los números que dibuja: por ejemplo, cuántos reportes hay en cada colonia. |
+| **Mapa de densidad** | Cuántas filas hay en cada celda de una cuadrícula. No publica lugares, y no muestra las celdas con menos de 3 filas. |
+| **Tabla**, **dispersión**, **línea de tiempo** y **mapa de puntos** | Los valores de cada fila en las columnas que elegiste. El mapa de puntos publica la latitud y la longitud de cada una. El editor lo avisa. |
+
+Con [filtros](/es/hagamosdata/pages/#filtros), cada visualización publica también sus números para cada combinación de filtros, nunca las filas.
+
+:::caution[Datos sensibles]
+Con datos de víctimas, personas en riesgo o lugares pequeños, no uses los tipos que publican filas. Para mostrar dónde pasa, usa el [mapa de densidad](/es/hagamosdata/maps/#cuatro-estilos) o un mapa por regiones.
+:::
+
+## Descargas
+
+Quienes visitan solo pueden descargar lo que tú permites en cada visualización: la imagen y, si lo marcas, un CSV con los mismos números que dibuja.
+
+## Hojas de Google
+
+Una hoja conectada debe estar compartida con un enlace. Quien consiga ese enlace puede leer toda la hoja. Mira [Cargar datos](/es/hagamosdata/get-data/#hoja-de-google-conectada).
+
+## En otros sitios
+
+Una visualización solo se puede mostrar en otro sitio si lo permites en su editor. Está apagado por defecto.
+
+## La licencia
+
+Una vez al día, el plugin le pregunta a la tienda de Red Jaguar si la licencia es válida. Solo manda la clave, el dominio y la versión del plugin. Mira [Cómo funcionan las licencias](/es/licenses/).
+
+¿Encontraste un problema de seguridad? Escribe a [roar@redjaguar.agency](mailto:roar@redjaguar.agency). Por favor no lo publiques.

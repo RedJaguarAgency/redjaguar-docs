@@ -5,7 +5,7 @@ sidebar:
   order: 1
 ---
 
-Los plugins de pago de Red Jaguar (News Sitemap & Schema y DataMaps) funcionan con una **licencia por sitio**. Se compra en [redjaguar.agency/plugins](https://redjaguar.agency/plugins/).
+Los plugins de pago de Red Jaguar (News Sitemap & Schema, DataMaps y Hagamos Data) funcionan con una **licencia por sitio**. Se compra en [redjaguar.agency/plugins](https://redjaguar.agency/plugins/).
 
 ## En resumen
 

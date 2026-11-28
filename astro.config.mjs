@@ -47,6 +47,10 @@ export default defineConfig({
 					items: [{ autogenerate: { directory: 'datamaps' } }],
 				},
 				{
+					label: 'Hagamos Data',
+					items: [{ autogenerate: { directory: 'hagamosdata' } }],
+				},
+				{
 					label: 'Newsroom Privacy & Optimizer',
 					items: [{ autogenerate: { directory: 'newsroom-privacy-optimizer' } }],
 				},
