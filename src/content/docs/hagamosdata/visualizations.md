@@ -9,6 +9,8 @@ A **visualization** is a chart, a map, a figure or a table made from a table of 
 
 ## 1. What do you want to tell?
 
+![The questions of "What do you want to tell?", with examples made from the table's columns.](../../../assets/hagamosdata/en/question.jpg)
+
 Start from your question, not from the chart. Each card has an example with the columns of your table:
 
 | Question | Kinds that answer it |
@@ -25,6 +27,8 @@ Start from your question, not from the chart. Each card has an example with the 
 If your table lacks something for a question (for example, a date column), the card says so. If you already know what you want, use **I already know which chart I want**.
 
 ## 2. Data
+
+![A visualization's editor: the kinds that answer the question and the preview.](../../../assets/hagamosdata/en/editor.jpg)
 
 - **Kind of visualization:** the kinds that answer your question come first, with the recommended one marked. The rest are under **See all N more kinds**. Below, a line explains what the chosen kind is good for.
 - **One mark for each:** the column whose values become bars, points or slices.

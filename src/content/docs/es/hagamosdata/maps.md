@@ -29,6 +29,8 @@ En algunos países, geoBoundaries tiene el primer nivel incompleto (por ejemplo,
 
 ## Cuatro estilos
 
+![Un mapa de densidad: dónde se concentran los incendios, sin publicar lugares.](../../../../assets/hagamosdata/es/maps.jpg)
+
 | Estilo | Para qué |
 |---|---|
 | **Regiones de color** | Cada región se colorea según su valor: más oscuro es más. Sirve para ver dónde; para comparar valores exactos, las barras se leen mejor. |

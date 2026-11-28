@@ -16,6 +16,8 @@ El plugin revisa tus datos y te dice qué encontró, por ejemplo:
 
 ## Pasos de limpieza
 
+![La pestaña Limpiar: problemas encontrados, pasos de limpieza y cómo quedan los datos.](../../../../assets/hagamosdata/es/clean.jpg)
+
 En **Agregar un paso…** eliges:
 
 | Paso | Qué hace |

@@ -9,6 +9,8 @@ An **infographic** puts several visualizations of the project together in one st
 
 ## Make one
 
+![The infographic editor: the blocks on the left and the preview on the right.](../../../assets/hagamosdata/en/infographic.jpg)
+
 1. In the project, under **Your infographics**, click **New infographic**.
 2. **Choose how to start:** a template. Then change what you need.
 3. Build the **Blocks**, top to bottom, as people will read it:

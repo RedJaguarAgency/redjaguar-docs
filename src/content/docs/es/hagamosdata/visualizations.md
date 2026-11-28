@@ -9,6 +9,8 @@ Una **visualización** es una gráfica, un mapa, una cifra o una tabla hecha con
 
 ## 1. ¿Qué quieres contar?
 
+![Las preguntas de «¿Qué quieres contar?», con ejemplos hechos con las columnas de la tabla.](../../../../assets/hagamosdata/es/question.jpg)
+
 Empieza por tu pregunta, no por la gráfica. Cada tarjeta trae un ejemplo con las columnas de tu tabla:
 
 | Pregunta | Tipos que la responden |
@@ -25,6 +27,8 @@ Empieza por tu pregunta, no por la gráfica. Cada tarjeta trae un ejemplo con la
 Si a tu tabla le falta algo para una pregunta (por ejemplo, una columna de fechas), la tarjeta lo dice. Si ya sabes qué quieres, usa **Ya sé qué gráfica quiero**.
 
 ## 2. Datos
+
+![El editor de una visualización: los tipos que responden la pregunta y la vista previa.](../../../../assets/hagamosdata/es/editor.jpg)
 
 - **Tipo de visualización:** primero salen los tipos que responden tu pregunta, con la recomendada marcada. Los demás están en **Ver los otros N tipos**. Debajo, una línea explica para qué sirve el tipo elegido.
 - **Una marca por cada:** la columna cuyos valores se vuelven barras, puntos o partes.

@@ -9,6 +9,8 @@ sidebar:
 
 ## Qué puedes hacer
 
+![La Galería: controles de estilo, filtros y las visualizaciones agrupadas por pregunta.](../../../../assets/hagamosdata/es/gallery.jpg)
+
 - **Ver cada tipo** con su explicación, agrupados por pregunta: «Las cifras», «¿Cómo cambió?», «¿Dónde pasa?», «¿Cómo se comparan?»… Los botones de arriba llevan a cada grupo.
 - **Tocarlas:** pasar el cursor, abrir **Ver los datos**, descargar la imagen.
 - **Filtrarlas** por fecha y por país, como en una página publicada.

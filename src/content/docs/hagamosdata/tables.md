@@ -9,6 +9,8 @@ A **table** is your data in rows and columns, as it came in. Each table has thre
 
 ## Data tab
 
+![The Data tab of a table, with the pencil on each column.](../../../assets/hagamosdata/en/table.jpg)
+
 - **Correct a cell:** click it, type and leave the cell. It saves by itself.
 - **Change a column:** click its name (it has a pencil). You can change the **Name** and the **Kind of data**, or use **Guess from the values**. Then **Save column**. **Delete column** is there too.
 - **Add row** and **Add column**, above the table. The × at the end of each row deletes it.

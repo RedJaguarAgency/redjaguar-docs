@@ -11,6 +11,8 @@ On the right, a preview with your visualizations: it changes as you choose, and 
 
 ## Options
 
+![The Style screen, with the preview.](../../../assets/hagamosdata/en/style.jpg)
+
 - **Theme:** Light, Dark, Institutional, High contrast or **My colors** (you choose the **Background**, the **Text** and the **Details**). The eight chart colors always stay the same, tested for color blindness.
 - **Main color** (charts with one series): one of the eight colors. New visualizations start with it; each one can change it.
 - **Font:** the theme's or others. Fonts are not loaded from other servers: if the one you pick is not on the visitor's device, a similar one is used.

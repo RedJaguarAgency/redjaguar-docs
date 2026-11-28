@@ -20,6 +20,8 @@ Una tabla puede tener hasta 50,000 filas y 100 columnas.
 
 ## Revisa tus datos antes de cargarlos
 
+![Revisar los datos antes de cargarlos: qué es cada fila y el tipo de cada columna.](../../../../assets/hagamosdata/es/get-data.jpg)
+
 Antes de cargar, el plugin te muestra lo que encontró:
 
 - **La primera fila tiene los nombres de las columnas:** desmárcala si tus datos empiezan en la primera fila.

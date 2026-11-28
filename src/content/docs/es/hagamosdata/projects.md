@@ -16,6 +16,8 @@ Un **proyecto** junta todo lo de un tema: sus tablas, sus visualizaciones y sus 
 
 ## La página del proyecto
 
+![La página de un proyecto: cifras, los pasos para publicarlo y sus datos.](../../../../assets/hagamosdata/es/projects.jpg)
+
 - **Arriba:** cuántas tablas, filas, problemas por limpiar y visualizaciones tiene.
 - **Para publicarlo:** los cuatro pasos (obtén, limpia, analiza y muestra tus datos) y **En una página**, con los que ya hiciste marcados y un enlace para cada uno.
 - **Tus datos:** las tablas del proyecto, con enlaces a **Limpiar** y **Analizar**, y el botón **Cargar datos**.

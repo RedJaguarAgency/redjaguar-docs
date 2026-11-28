@@ -9,6 +9,8 @@ Una **infografía** junta varias visualizaciones del proyecto en una sola histor
 
 ## Hacer una
 
+![El editor de infografías: los bloques a la izquierda y la vista previa a la derecha.](../../../../assets/hagamosdata/es/infographic.jpg)
+
 1. En el proyecto, en **Tus infografías**, haz clic en **Infografía nueva**.
 2. **Elige cómo empezar:** una plantilla. Luego cambia lo que necesites.
 3. Arma los **Bloques**, de arriba abajo, como la van a leer:

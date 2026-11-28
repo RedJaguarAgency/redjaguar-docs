@@ -36,22 +36,27 @@ export default defineConfig({
 				{
 					label: 'Licenses and account',
 					translations: { es: 'Licencias y cuenta' },
+					collapsed: true,
 					items: [{ autogenerate: { directory: 'licenses' } }],
 				},
 				{
 					label: 'News Sitemap & Schema',
+					collapsed: true,
 					items: [{ autogenerate: { directory: 'news-sitemap-schema' } }],
 				},
 				{
 					label: 'DataMaps',
+					collapsed: true,
 					items: [{ autogenerate: { directory: 'datamaps' } }],
 				},
 				{
 					label: 'Hagamos Data',
+					collapsed: true,
 					items: [{ autogenerate: { directory: 'hagamosdata' } }],
 				},
 				{
 					label: 'Newsroom Privacy & Optimizer',
+					collapsed: true,
 					items: [{ autogenerate: { directory: 'newsroom-privacy-optimizer' } }],
 				},
 				{ label: 'Support', translations: { es: 'Soporte' }, slug: 'support' },

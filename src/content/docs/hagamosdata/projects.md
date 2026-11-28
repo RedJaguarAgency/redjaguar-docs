@@ -16,6 +16,8 @@ A **project** puts together everything about one topic: its tables, its visualiz
 
 ## The project's page
 
+![A project's page: figures, the steps to publish it and its data.](../../../assets/hagamosdata/en/projects.jpg)
+
 - **At the top:** how many tables, rows, problems to clean and visualizations it has.
 - **To publish it:** the four steps (get, clean, analyze and show your data) and **On a page**, with the ones you already did ticked and a link for each.
 - **Your data:** the project's tables, with links to **Clean** and **Analyze**, and the **Bring in data** button.

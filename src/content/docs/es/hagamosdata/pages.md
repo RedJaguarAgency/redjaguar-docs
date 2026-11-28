@@ -7,6 +7,8 @@ sidebar:
 
 ## Agregar una visualización a una página
 
+![Las visualizaciones dibujadas dentro del editor de páginas.](../../../../assets/hagamosdata/es/block-editor.jpg)
+
 Tres formas:
 
 - **Desde la visualización:** en **Muéstrala en tu sitio → Agrégala a una página**, elige la página (o una nueva, en borrador) y haz clic en **Agregarla**.
@@ -16,6 +18,8 @@ Tres formas:
 También hay un widget para Elementor.
 
 ## Una página por preguntas
+
+![Una página por preguntas: el índice arriba y los filtros por fecha y por país.](../../../../assets/hagamosdata/es/page.jpg)
 
 En el proyecto, **Para publicarlo → En una página → Crear una página: por preguntas, con índice** arma una página en borrador con:
 

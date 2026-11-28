@@ -29,6 +29,8 @@ In some countries, geoBoundaries has an incomplete first level (for example, 12 
 
 ## Four styles
 
+![A density map: where the fires gather, without publishing places.](../../../assets/hagamosdata/en/maps.jpg)
+
 | Style | What for |
 |---|---|
 | **Colored regions** | Each region is colored by its value: darker is more. Good to see where; to compare exact values, bars read better. |

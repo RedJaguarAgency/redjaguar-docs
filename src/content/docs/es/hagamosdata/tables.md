@@ -9,6 +9,8 @@ Una **tabla** son tus datos en filas y columnas, tal como llegaron. Cada tabla t
 
 ## Pestaña Datos
 
+![La pestaña Datos de una tabla, con el lápiz en cada columna.](../../../../assets/hagamosdata/es/table.jpg)
+
 - **Corregir una celda:** haz clic en ella, escribe y sal de la celda. Se guarda sola.
 - **Cambiar una columna:** haz clic en su nombre (tiene un lápiz). Puedes cambiar el **Nombre** y el **Tipo de dato**, o usar **Adivinar por los valores**. Luego **Guardar columna**. Ahí también está **Borrar columna**.
 - **Agregar fila** y **Agregar columna**, arriba de la tabla. La × al final de cada fila la borra.

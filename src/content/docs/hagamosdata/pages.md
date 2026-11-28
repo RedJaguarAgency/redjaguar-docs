@@ -7,6 +7,8 @@ sidebar:
 
 ## Add a visualization to a page
 
+![Visualizations drawn inside the page editor.](../../../assets/hagamosdata/en/block-editor.jpg)
+
 Three ways:
 
 - **From the visualization:** in **Show it on your site → Add it to a page**, choose the page (or a new draft one) and click **Add it**.
@@ -16,6 +18,8 @@ Three ways:
 There is also an Elementor widget.
 
 ## A page by question
+
+![A page by question: the index at the top and the filters by date and country.](../../../assets/hagamosdata/en/page.jpg)
 
 In the project, **To publish it → On a page → Create a page: by question, with an index** makes a draft page with:
 

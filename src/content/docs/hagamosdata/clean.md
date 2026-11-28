@@ -16,6 +16,8 @@ The plugin checks your data and tells you what it found, for example:
 
 ## Cleaning steps
 
+![The Clean tab: problems found, cleaning steps and how the data looks.](../../../assets/hagamosdata/en/clean.jpg)
+
 In **Add a step…** you choose:
 
 | Step | What it does |

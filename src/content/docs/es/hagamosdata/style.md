@@ -11,6 +11,8 @@ A la derecha, una vista previa con tus visualizaciones: cambia mientras eliges, 
 
 ## Opciones
 
+![La pantalla Estilo, con la vista previa.](../../../../assets/hagamosdata/es/style.jpg)
+
 - **Tema:** Clara, Oscura, Institucional, Alto contraste o **Mis colores** (eliges el **Fondo**, el **Texto** y los **Detalles**). Los ocho colores de las gráficas son siempre los mismos, revisados para daltonismo.
 - **Color principal** (gráficas de una sola serie): uno de ocho colores revisados para daltonismo. Las visualizaciones nuevas empiezan con él; cada una puede cambiarlo.
 - **Tipografía:** la del tema u otras. Las tipografías no se cargan de otros servidores: si la que eliges no está en el dispositivo de quien visita, se usa una parecida.

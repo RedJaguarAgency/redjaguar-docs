@@ -20,6 +20,8 @@ A table can have up to 50,000 rows and 100 columns.
 
 ## Check your data before bringing it in
 
+![Checking the data before bringing it in: what each row is and the kind of each column.](../../../assets/hagamosdata/en/get-data.jpg)
+
 Before bringing it in, the plugin shows what it found:
 
 - **The first row has the column names:** untick it if your data starts on the first row.

@@ -17,6 +17,8 @@ One card per column, with how many cells have data and how many are empty, and a
 
 ## Group and calculate
 
+![Group and calculate: fires by country, largest first.](../../../assets/hagamosdata/en/analyze.jpg)
+
 Like a pivot table: put the rows in groups and calculate something for each group.
 
 1. **Group by:** the column of the groups (for example, Neighborhood). **and also by** adds a second one.

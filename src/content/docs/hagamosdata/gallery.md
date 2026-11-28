@@ -9,6 +9,8 @@ sidebar:
 
 ## What you can do
 
+![The Gallery: style controls, filters and the visualizations grouped by question.](../../../assets/hagamosdata/en/gallery.jpg)
+
 - **See each kind** with its explanation, grouped by question: "The figures", "How has it changed?", "Where does it happen?", "How do they compare?"… The buttons at the top go to each group.
 - **Touch them:** hover, open **See the data**, download the image.
 - **Filter them** by date and by country, as on a published page.

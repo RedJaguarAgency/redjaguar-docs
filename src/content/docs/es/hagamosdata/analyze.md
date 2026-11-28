@@ -17,6 +17,8 @@ Una tarjeta por columna, con cuántas celdas tienen dato y cuántas están vací
 
 ## Agrupar y calcular
 
+![Agrupar y calcular: incendios por país, de mayor a menor.](../../../../assets/hagamosdata/es/analyze.jpg)
+
 Como una tabla dinámica: junta las filas en grupos y calcula algo para cada grupo.
 
 1. **Agrupar por:** la columna de los grupos (por ejemplo, Colonia). **y también por** agrega una segunda.
