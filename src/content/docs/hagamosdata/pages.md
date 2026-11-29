@@ -12,10 +12,10 @@ sidebar:
 Three ways:
 
 - **From the visualization:** in **Show it on your site → Add it to a page**, choose the page (or a new draft one) and click **Add it**.
-- **With the block:** in the page editor, add the **Red Jaguar Hagamos Data** block and choose the visualization or infographic. You see it drawn in the editor, as it will look when published.
+- **With the block:** in the page editor, add the **Red Jaguar Hagamos Data** block and choose the visualization or infographic. People who use Hagamos Data see it drawn in the editor, as it will look when published. Other people who edit pages, such as those with the Author role, see its name; it is drawn in the page preview.
 - **With the shortcode:** `[hagamosdata id="37"]` for a visualization and `[hagamosdata_infografia id="2"]` for an infographic, in a Shortcode block. Each one shows its code in its editor and on the project's page.
 
-There is also an Elementor widget.
+In Elementor, use the **Red Jaguar Hagamos Data** widget and choose the visualization or infographic.
 
 ## A page by question
 

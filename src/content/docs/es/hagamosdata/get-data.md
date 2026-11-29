@@ -53,7 +53,7 @@ Puedes cambiar el tipo después, en la [tabla](/es/hagamosdata/tables/). Tus dat
 Sigue trabajando en tu hoja: la tabla la sigue sola y tus [pasos de limpieza](/es/hagamosdata/clean/) se vuelven a aplicar a los datos nuevos.
 
 - Para poder leerla, la hoja debe estar compartida con «Cualquier persona con el enlace» o publicada en la web.
-- Cada lectura reemplaza las filas por las de la hoja: arregla los datos en la hoja o con pasos de limpieza, no a mano en la tabla.
+- Cada lectura reemplaza las filas por las de la hoja. Por eso, en la tabla las celdas son de solo lectura: arregla los datos en la hoja o con pasos de limpieza.
 - En la tabla, el cuadro **Sigue una hoja de Google** tiene **Leer la hoja ahora** y **Dejar de seguir la hoja**.
 
 :::caution[Datos sensibles]

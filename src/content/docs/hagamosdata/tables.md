@@ -14,6 +14,7 @@ A **table** is your data in rows and columns, as it came in. Each table has thre
 - **Correct a cell:** click it, type and leave the cell. It saves by itself.
 - **Change a column:** click its name (it has a pencil). You can change the **Name** and the **Kind of data**, or use **Guess from the values**. Then **Save column**. **Delete column** is there too.
 - **Add row** and **Add column**, above the table. The × at the end of each row deletes it.
+- If the table [follows a Google Sheet](/hagamosdata/get-data/#connected-google-sheet), its cells are read-only: changes are made in the sheet.
 - **Orange cells:** they do not look like the kind of data of their column (for example, "n/a" in a number column). Fix them here or in Clean. Above the table you see how many there are on the page.
 
 The table shows 100 rows at a time.

@@ -19,7 +19,7 @@ sidebar:
 | **Density map** | How many rows there are in each cell of a grid. It does not publish places, and hides cells with fewer than 3 rows. |
 | **Table**, **scatter**, **timeline** and **map of points** | The values of each row in the columns you chose. The map of points publishes the latitude and longitude of each one. The editor says so. |
 
-With [filters](/hagamosdata/pages/#filters), each visualization also publishes its numbers for each combination of filters, never the rows.
+With [filters](/hagamosdata/pages/#filters), each visualization also publishes its numbers for each combination of filters, never the rows. When there are many, they go in a separate file in your site's uploads folder (`redjaguar-hagamosdata/public/`), so the page is lighter; they are the same numbers.
 
 :::caution[Sensitive data]
 With data about victims, people at risk or small places, do not use the kinds that publish rows. To show where something happens, use the [density map](/hagamosdata/maps/#four-styles) or a map by regions.

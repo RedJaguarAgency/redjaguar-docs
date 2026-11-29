@@ -14,6 +14,7 @@ Una **tabla** son tus datos en filas y columnas, tal como llegaron. Cada tabla t
 - **Corregir una celda:** haz clic en ella, escribe y sal de la celda. Se guarda sola.
 - **Cambiar una columna:** haz clic en su nombre (tiene un lápiz). Puedes cambiar el **Nombre** y el **Tipo de dato**, o usar **Adivinar por los valores**. Luego **Guardar columna**. Ahí también está **Borrar columna**.
 - **Agregar fila** y **Agregar columna**, arriba de la tabla. La × al final de cada fila la borra.
+- Si la tabla [sigue una hoja de Google](/es/hagamosdata/get-data/#hoja-de-google-conectada), sus celdas son de solo lectura: los cambios se hacen en la hoja.
 - **Celdas en naranja:** no parecen del tipo de dato de su columna (por ejemplo, «n/d» en una columna de números). Arréglalas aquí o en Limpiar. Arriba se cuenta cuántas hay en la página.
 
 La tabla se muestra de 100 en 100 filas.

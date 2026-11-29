@@ -53,7 +53,7 @@ You can change the kind later, in the [table](/hagamosdata/tables/). Your data i
 Keep working in your sheet: the table follows it by itself, and your [cleaning steps](/hagamosdata/clean/) are applied again to the new data.
 
 - To be read, the sheet must be shared with "Anyone with the link" or published to the web.
-- Each reading replaces the rows with the ones in the sheet: fix the data in the sheet or with cleaning steps, not by hand in the table.
+- Each reading replaces the rows with the ones in the sheet. That is why its cells are read-only in the table: fix the data in the sheet or with cleaning steps.
 - In the table, the **Follows a Google Sheet** box has **Read the sheet now** and **Stop following the sheet**.
 
 :::caution[Sensitive data]

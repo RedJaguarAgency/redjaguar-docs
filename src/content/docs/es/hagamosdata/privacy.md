@@ -19,7 +19,7 @@ sidebar:
 | **Mapa de densidad** | Cuántas filas hay en cada celda de una cuadrícula. No publica lugares, y no muestra las celdas con menos de 3 filas. |
 | **Tabla**, **dispersión**, **línea de tiempo** y **mapa de puntos** | Los valores de cada fila en las columnas que elegiste. El mapa de puntos publica la latitud y la longitud de cada una. El editor lo avisa. |
 
-Con [filtros](/es/hagamosdata/pages/#filtros), cada visualización publica también sus números para cada combinación de filtros, nunca las filas.
+Con [filtros](/es/hagamosdata/pages/#filtros), cada visualización publica también sus números para cada combinación de filtros, nunca las filas. Cuando son muchos, van en un archivo aparte en la carpeta de archivos subidos de tu sitio (`redjaguar-hagamosdata/public/`), para que la página pese menos; son los mismos números.
 
 :::caution[Datos sensibles]
 Con datos de víctimas, personas en riesgo o lugares pequeños, no uses los tipos que publican filas. Para mostrar dónde pasa, usa el [mapa de densidad](/es/hagamosdata/maps/#cuatro-estilos) o un mapa por regiones.
