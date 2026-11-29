@@ -171,7 +171,6 @@ Nada se publica sin confirmación de Phi: un push a `main` es publicar.
 ## Pendientes
 
 - Borrar la copia vieja de `/docs.redjaguar.agency` y el subdominio en el cPanel del hosting (ya no se usan).
-- Verificar el dominio `redjaguar.agency` en la organización de GitHub (Settings → Pages → Add a domain).
 
 - Videos de DataMaps en inglés.
 - Confirmar las direcciones en español de la tienda (Mi cuenta, licencia donada, términos, reembolsos). Por ahora el manual en español enlaza a las de inglés.
