@@ -25,6 +25,12 @@ Con [filtros](/es/hagamosdata/pages/#filtros), cada visualización publica tambi
 Con datos de víctimas, personas en riesgo o lugares pequeños, no uses los tipos que publican filas. Para mostrar dónde pasa, usa el [mapa de densidad](/es/hagamosdata/maps/#cuatro-estilos) o un mapa por regiones.
 :::
 
+## Cuando corriges o borras datos
+
+- Las visualizaciones que publican filas (tabla, dispersión, línea de tiempo y mapa de puntos) cambian en cuanto guardas.
+- Las demás pueden mostrar los números anteriores unos minutos (normalmente hasta 15) mientras se recalculan sin que nadie tenga que esperar.
+- Si tu sitio usa un plugin de caché de páginas, vacíalo después de quitar datos sensibles: esas copias las guarda ese plugin, no Hagamos Data.
+
 ## Descargas
 
 Quienes visitan solo pueden descargar lo que tú permites en cada visualización: la imagen y, si lo marcas, un CSV con los mismos números que dibuja.

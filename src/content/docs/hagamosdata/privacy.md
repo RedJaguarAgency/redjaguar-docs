@@ -25,6 +25,12 @@ With [filters](/hagamosdata/pages/#filters), each visualization also publishes i
 With data about victims, people at risk or small places, do not use the kinds that publish rows. To show where something happens, use the [density map](/hagamosdata/maps/#four-styles) or a map by regions.
 :::
 
+## When you fix or delete data
+
+- Visualizations that publish rows (table, scatter, timeline and map of points) change as soon as you save.
+- The others may show the previous numbers for a few minutes (usually up to 15) while they are calculated again without anyone having to wait.
+- If your site uses a page cache plugin, empty it after removing sensitive data: that plugin keeps those copies, not Hagamos Data.
+
 ## Downloads
 
 Visitors can only download what you allow in each visualization: the image and, if you tick it, a CSV with the same numbers it draws.
