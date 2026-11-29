@@ -31,6 +31,16 @@ Con datos de víctimas, personas en riesgo o lugares pequeños, no uses los tipo
 - Las demás pueden mostrar los números anteriores unos minutos (normalmente hasta 15) mientras se recalculan sin que nadie tenga que esperar.
 - Si tu sitio usa un plugin de caché de páginas, vacíalo después de quitar datos sensibles: esas copias las guarda ese plugin, no Hagamos Data.
 
+## Visualizaciones sin publicar
+
+Una visualización que todavía no está en ninguna página publicada solo la ven quienes usan Hagamos Data. Otras personas con cuenta en tu sitio (por ejemplo, con el rol de autor o de colaborador) solo ven y pueden elegir las que ya son públicas:
+
+- las que están en una página o entrada publicada;
+- las que están en una infografía publicada;
+- las que permitiste mostrar en otros sitios.
+
+En lugar de las demás ven un aviso, también en la vista previa de sus borradores.
+
 ## Descargas
 
 Quienes visitan solo pueden descargar lo que tú permites en cada visualización: la imagen y, si lo marcas, un CSV con los mismos números que dibuja.

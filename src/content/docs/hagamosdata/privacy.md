@@ -31,6 +31,16 @@ With data about victims, people at risk or small places, do not use the kinds th
 - The others may show the previous numbers for a few minutes (usually up to 15) while they are calculated again without anyone having to wait.
 - If your site uses a page cache plugin, empty it after removing sensitive data: that plugin keeps those copies, not Hagamos Data.
 
+## Unpublished visualizations
+
+A visualization that is not on any published page yet is only seen by people who use Hagamos Data. Other people with an account on your site (for example, with the Author or Contributor role) only see and can choose the ones that are already public:
+
+- the ones on a published page or post;
+- the ones in a published infographic;
+- the ones you allowed in other sites.
+
+Instead of the others they see a notice, also in the preview of their drafts.
+
 ## Downloads
 
 Visitors can only download what you allow in each visualization: the image and, if you tick it, a CSV with the same numbers it draws.

@@ -12,7 +12,7 @@ sidebar:
 Tres formas:
 
 - **Desde la visualización:** en **Muéstrala en tu sitio → Agrégala a una página**, elige la página (o una nueva, en borrador) y haz clic en **Agregarla**.
-- **Con el bloque:** en el editor de páginas, agrega el bloque **Red Jaguar Hagamos Data** y elige la visualización o la infografía. Quienes usan Hagamos Data la ven dibujada en el editor, tal como saldrá publicada. Otras personas que editan páginas, como quienes tienen el rol de autor, ven su nombre; se dibuja en la vista previa de la página.
+- **Con el bloque:** en el editor de páginas, agrega el bloque **Red Jaguar Hagamos Data** y elige la visualización o la infografía. Quienes usan Hagamos Data la ven dibujada en el editor, tal como saldrá publicada. Otras personas que editan páginas, como quienes tienen el rol de autor, ven su nombre y solo pueden elegir las que ya son públicas (mira [Privacidad](/es/hagamosdata/privacy/#visualizaciones-sin-publicar)).
 - **Con el código corto:** `[hagamosdata id="37"]` para una visualización y `[hagamosdata_infografia id="2"]` para una infografía, en un bloque «Código corto». Cada una muestra su código en el editor y en la página del proyecto.
 
 En Elementor, usa el widget **Red Jaguar Hagamos Data** y elige la visualización o la infografía.
